@@ -1,3 +1,31 @@
 <resources>
-    <string name="app_name">prueba_tecnica</string>
+    <string name="app_name">Pokémon Abilities</string>
+    
+    <!-- Common -->
+    <string name="retry">Reintentar</string>
+    <string name="error_icon">Icono de error</string>
+    <string name="view_details">Ver detalles</string>
+    <string name="loading">Cargando…</string>
+    <string name="loading_more">Cargando más…</string>
+    <string name="loading_detail">Cargando detalles…</string>
+    <string name="error_title">¡Oops! Algo salió mal</string>
+    <string name="abilities_subtitle">Descubre todas las habilidades</string>
+    
+    <!-- List Fragment -->
+    <string name="abilities_list">Lista de Habilidades</string>
+    <string name="error_loading_abilities">Error al cargar las habilidades</string>
+    
+    <!-- Detail Fragment -->
+    <string name="ability_detail">Detalle de Habilidad</string>
+    <string name="basic_info">Información Básica</string>
+    <string name="description">Descripción</string>
+    <string name="pokemon_with_ability">Pokémon con esta habilidad</string>
+    <string name="error_loading_detail">Error al cargar el detalle</string>
+    <string name="generation">Generación: %1$s</string>
+    <string name="pokemon_count">Total: %1$d Pokémon</string>
+    <string name="ability_id">ID: %1$d</string>
+    
+    <!-- Error messages -->
+    <string name="no_internet_connection">Sin conexión a internet</string>
+    <string name="unknown_error">Error desconocido</string>
 </resources>

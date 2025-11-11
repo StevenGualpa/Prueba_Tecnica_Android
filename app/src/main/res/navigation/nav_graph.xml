@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/abilityListFragment">
+
+    <!-- Fragment de Lista -->
+    <fragment
+        android:id="@+id/abilityListFragment"
+        android:name="com.example.prueba_tecnica.ui.list.AbilityListFragment"
+        android:label="@string/abilities_list"
+        tools:layout="@layout/fragment_ability_list">
+        
+        <action
+            android:id="@+id/action_abilityListFragment_to_abilityDetailFragment"
+            app:destination="@id/abilityDetailFragment"
+            app:enterAnim="@android:anim/slide_in_left"
+            app:exitAnim="@android:anim/fade_out"
+            app:popEnterAnim="@android:anim/fade_in"
+            app:popExitAnim="@android:anim/slide_out_right" />
+    </fragment>
+
+    <!-- Fragment de Detalle -->
+    <fragment
+        android:id="@+id/abilityDetailFragment"
+        android:name="com.example.prueba_tecnica.ui.detail.AbilityDetailFragment"
+        android:label="@string/ability_detail"
+        tools:layout="@layout/fragment_ability_detail">
+        
+        <argument
+            android:name="abilityId"
+            app:argType="integer" />
+        
+        <argument
+            android:name="abilityName"
+            app:argType="string" />
+    </fragment>
+
+</navigation>
+
